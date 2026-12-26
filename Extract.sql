@@ -1,0 +1,35 @@
+CREATE DATABASE MediCare_Pharmacy;
+GO
+/*===Extract======*/
+CREATE TABLE raw_pharmacy_data (
+    transaction_id TEXT,
+    transaction_date TEXT,
+    customer_id TEXT,
+    gender TEXT,
+    customer_age TEXT,
+    customer_city TEXT,
+    loyalty_level TEXT,
+    medicine_code TEXT,
+    medicine_name TEXT,
+    brand TEXT,
+    category TEXT,
+    subcategory TEXT,
+    medicine_type TEXT,
+    dosage_form TEXT,
+    branch_code TEXT,
+    branch_name TEXT,
+    region TEXT,
+    manager_name TEXT,
+    pharmacist_name TEXT,
+    supplier_id TEXT,
+    supplier_name TEXT,
+    supplier_type TEXT,
+    supplier_city TEXT,
+    quantity_sold TEXT,
+    unit_price TEXT,
+    unit_cost TEXT,
+    discount TEXT,
+    stock_quantity TEXT,
+    reorder_level TEXT,
+    expiry_date TEXT
+);
