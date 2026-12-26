@@ -1,6 +1,11 @@
 # MediCare Pharmacy — Data Warehouse Project
 
-A centralized Data Warehouse design for **MediCare Pharmacy**, consolidating data across multiple branches and operational sources to support business intelligence, reporting, and decision-making.
+An end-to-end Data Warehouse, ETL, and reporting pipeline for **MediCare Pharmacy**, consolidating data across multiple branches and operational sources to support business intelligence, reporting, and decision-making.
+
+## Tech Stack & Implementation
+- **Database & Data Warehouse:** SQL Server (Enhanced Star Schema)
+- **ETL & Analytics:** SAS Studio
+- **Key Features:** Data cleansing, Slowly Changing Dimension (SCD Type 2) history tracking, and 10 analytical reporting queries
 
 ## Operational Data Sources
 - **Transaction System** — Daily medicine sales per branch
